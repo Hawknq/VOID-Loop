@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## 1.8.1
+- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+
 ## 1.8.0
 - 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
 
