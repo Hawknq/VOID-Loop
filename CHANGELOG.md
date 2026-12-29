@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## 1.6.0
+- Ekrandan GIF: sekmeni ya da ekranını 30 saniyeye kadar kaydet.
+- Alan kırpma: önizlemede sürükleyerek istediğin bölümü seç.
+- Oluşturduğun GIF'i "♪ Ses ekle" ile Sesli GIF bölümüne gönder.
+- GIF stüdyosu ve görsel listesi yenilendi; bölümler arasında üst menüden geçiş.
+
 ## 1.5.0
 - GIF / çıkartma sayfasında yazı ekleme, hız ayarı (0.5×–2×) ve Ctrl+V ile yapıştırma.
 

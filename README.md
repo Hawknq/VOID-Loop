@@ -1,5 +1,6 @@
-<p align="center"><img src="images/logo.svg" alt="VOID Loop" width="120"></p>
-<h1 align="center">VOID™ Loop</h1>
+<p align="center">
+  <a href="VOID-Loop.zip"><img src="images/hero.png" alt="VOID Loop'u indir" width="100%"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Hawknq"><b>Profil</b></a> ·
@@ -12,52 +13,96 @@
 </p>
 
 <p align="center">
-  <b>Sesli GIF, çıkartma ve görsel kaydetme</b> · Chrome / Brave / Opera eklentisi<br>
-  Fotoğrafa ses ekle, videoyu kırpıp GIF ya da WhatsApp çıkartması yap, sitelerdeki görselleri sağ tıkla kaydet.
+  <b>Sesli GIF ve GIF stüdyosu</b> · Chrome / Brave / Opera eklentisi<br>
+  Fotoğrafa ses ekle, videoyu ya da ekranını GIF'e çevir, WhatsApp çıkartması yap,<br>
+  sitelerdeki görselleri sağ tıkla kaydet.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.5.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.6.0-f33b46?style=for-the-badge">
+  <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
 
-<p align="center"><a href="VOID-Loop.zip"><b>⬇️ VOID Loop'u indir</b></a></p>
+<p align="center">
+  <a href="VOID-Loop.zip"><img src="images/cta.png" alt="VOID Loop'u indir" width="420"></a>
+</p>
 
----
+<p align="center">
+  <img src="images/divider.svg" alt="" width="100%">
+</p>
 
-## Sesli GIF
-Fotoğraf, GIF ya da videoya müzik veya ses kaydı ekle; WhatsApp, Instagram ve Discord boyutlarında video olarak al.
+<img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
 
-![Uygulama](images/uygulama.png)
+| GIF stüdyosu | Alan kırpma |
+| :---: | :---: |
+| <img src="images/gif.png" alt="GIF stüdyosu" width="420"> | <img src="images/kirp.png" alt="Alan kırpma" width="420"> |
 
-## GIF ve WhatsApp çıkartması
-Videoyu kırp, yazı ekle, hızını ayarla. Çıkartma 512×512 WebP olarak hazırlanır; WhatsApp'a eklemek için bir çıkartma uygulaması gerekir.
+| Sesli GIF | WhatsApp çıkartması |
+| :---: | :---: |
+| <img src="images/uygulama.png" alt="Sesli GIF uygulaması" width="420"> | <img src="images/cikartma.png" alt="Çıkartma" width="420"> |
 
-![GIF](images/gif.png)
-![Çıkartma](images/cikartma.png)
-
-## Sağ tıkla kaydet
-Bir görsele sağ tıkla → **VOID Loop**: kaydet, PNG / JPG / GIF olarak kaydet, uygulamada aç ya da sayfadaki tüm görselleri topluca indir.
-
-![Toplu indirme](images/galeri.png)
+<p align="center"><img src="images/galeri.png" alt="Sayfadaki tüm görseller" width="100%"></p>
 
 > Ekran görüntülerindeki görseller örnektir.
 
-## Kurulum
+<img src="images/t-ozellik.png" alt="Özellikler" width="100%">
+
+<p align="center"><img src="images/cards.png" alt="Özellikler" width="100%"></p>
+
+<img src="images/t-kurulum.png" alt="Kurulum" width="100%">
+
+> ⚠️ Eklenti, seçtiğin klasörden çalışır. Klasörü silersen, taşırsan ya da adını değiştirirsen çalışmaz. **İndirilenler** yerine kalıcı bir yer seç (ör. `Belgeler\VOID-Loop`).
+
 1. [VOID-Loop.zip](VOID-Loop.zip) dosyasını indir ve kalıcı bir klasöre çıkar.
-2. `chrome://extensions` (Brave: `brave://extensions`, Opera: `opera://extensions`) sayfasını aç.
-3. **Geliştirici modu**nu aç.
-4. **Paketlenmemiş öğe yükle** → **VOID-Loop** klasörünü seç.
+2. Adres çubuğuna yaz:
+   - Chrome: `chrome://extensions`
+   - Brave: `brave://extensions`
+   - Opera: `opera://extensions`
+3. Sağ üstten **Geliştirici modu**nu aç.
+4. **Paketlenmemiş öğe yükle** → içinde `manifest.json` olan **VOID-Loop** klasörünü seç.
+5. Araç çubuğundaki **VOID Loop** simgesine bas. Sitelerde sağ tıkla → **VOID Loop**.
+
+**Güncelleme:** Eski klasörün içeriğini yenisiyle değiştir, uzantılar sayfasında ↻ simgesine bas.
+
+<img src="images/t-sss.png" alt="Sık sorulanlar" width="100%">
+
+<details>
+<summary><b>YouTube videosunu neden GIF yapamıyorum?</b></summary>
+
+YouTube gibi siteler videoyu parça parça yayınlar, dosya olarak alınamaz. Stüdyodaki <b>Ekranı kaydet</b> ile sekmeni kaydedip GIF yapabilirsin. Şifreli (DRM) videolar kayıtta siyah çıkar.
+</details>
+
+<details>
+<summary><b>Çıkartmayı WhatsApp'a nasıl eklerim?</b></summary>
+
+VOID Loop 512×512 WebP dosyasını hazırlar. WhatsApp'a eklemek için bir çıkartma uygulaması gerekir.
+</details>
+
+<details>
+<summary><b>Ekran kaydında ses var mı?</b></summary>
+
+Yok, GIF sessizdir. Ses istersen GIF'i oluşturduktan sonra <b>♪ Ses ekle</b> ile Sesli GIF bölümüne gönder.
+</details>
+
+<details>
+<summary><b>Site izni neden soruluyor?</b></summary>
+
+Bazı sitelerdeki görselleri indirebilmek için tarayıcı o siteye erişim izni ister. Yalnızca gerektiğinde ve o site için sorulur.
+</details>
 
 ## Notlar
-- Parça parça yayınlanan videolar (YouTube gibi) kaydedilemez.
 - Yalnızca hakkın olan içeriği indir ve paylaş.
+- Tarayıcı mağazalarında yayınlanmaz. Resmi tek kaynak bu depodur.
 
 ## Lisans
-Açık kaynak **değildir**; kişisel kullanım için ücretsizdir.
+VOID Loop **açık kaynak değildir**; kişisel kullanım için ücretsizdir.
+
 [LICENSE](LICENSE) · [EULA](EULA.txt) · [Marka](TRADEMARK.md) · [Gizlilik](PRIVACY.md)
 
 ---
-<p align="center"><b>VOID™ Loop</b> · © 2026 Tunahan Asma (Hawking)</p>
+
+<p align="center"><b>VOID™ Loop</b> · © 2026 Tunahan Asma (Hawking) · Tüm hakları saklıdır<br>
+<a href="https://hawkingunion.space">hawkingunion.space</a></p>

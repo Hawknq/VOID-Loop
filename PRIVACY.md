@@ -22,6 +22,7 @@ Sağ tıkla seçtiğin ya da listelediğin görsel ve videolar, bulundukları si
 - **Tıklanan sekme ve betik ekleme:** "Sayfadaki tüm görseller" dediğinde o sayfadaki görselleri listelemek.
 - **Site erişimi:** kurulumda istenmez; gerektiğinde ilgili site için sorulur.
 - **Mikrofon:** yalnızca sen ses kaydı başlatırsan; kayıt cihazında kalır.
+- **Ekran kaydı:** yalnızca sen "Ekranı kaydet"e basıp tarayıcının penceresinden bir sekme ya da ekran seçersen başlar; kayıt cihazında kalır, hiçbir yere gönderilmez.
 
 ## İletişim
 **Tunahan Asma (Hawking)** · [tuna.asma@outlook.com](mailto:tuna.asma@outlook.com) · [hawkingunion.space](https://hawkingunion.space)
