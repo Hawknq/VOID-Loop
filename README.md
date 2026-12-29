@@ -20,10 +20,10 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.6.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.6.1-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
-  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
 </p>
 
 <p align="center">

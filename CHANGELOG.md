@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## 1.6.1
+- Loop kendi rengine kavuştu: turuncu. Logo, simgeler ve arayüz güncellendi.
+
 ## 1.6.0
 - Ekrandan GIF: sekmeni ya da ekranını 30 saniyeye kadar kaydet.
 - Alan kırpma: önizlemede sürükleyerek istediğin bölümü seç.

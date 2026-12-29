@@ -9,13 +9,13 @@
 @keyframes shine{0%{stroke-dashoffset:300}100%{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f33b46" stop-opacity=".55"/><stop offset="1" stop-color="#f33b46" stop-opacity="0"/></radialGradient>
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171c27"/><stop offset="1" stop-color="#07090d"/></linearGradient></defs>
 <rect x="1" y="1" width="126" height="126" rx="30" fill="url(#bg)" stroke="#2b3342" stroke-width="2"/>
-<circle class="glow" cx="64" cy="64" r="56" fill="url(#g)" opacity=".5"/><circle class="shine" cx="64" cy="64" r="56" fill="none" stroke="#ff4652" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="40 260" stroke-linecap="round"/>
+<circle class="glow" cx="64" cy="64" r="56" fill="url(#g)" opacity=".5"/><circle class="shine" cx="64" cy="64" r="56" fill="none" stroke="#ff9d3d" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="40 260" stroke-linecap="round"/>
 <g class="ring">
 <path d="M25.96 51.64A40 40 0 0 1 95.52 39.37" fill="none" stroke="#f4f6fa" stroke-width="9" stroke-linecap="round"/><path d="M103.31 49.34 L102.89 33.62 L88.15 45.13Z" fill="#f4f6fa"/>
-<path d="M102.04 76.36A40 40 0 0 1 32.48 88.63" fill="none" stroke="#f33b46" stroke-width="9" stroke-linecap="round"/><path d="M24.69 78.66 L25.11 94.38 L39.85 82.87Z" fill="#f33b46"/>
+<path d="M102.04 76.36A40 40 0 0 1 32.48 88.63" fill="none" stroke="#ff8a1f" stroke-width="9" stroke-linecap="round"/><path d="M24.69 78.66 L25.11 94.38 L39.85 82.87Z" fill="#ff8a1f"/>
 </g>
-<rect class="b" style="animation-delay:-0s" x="43" y="55.0" width="6" height="18" rx="3" fill="#f4f6fa"/><rect class="b" style="animation-delay:-0.15s" x="52" y="47.0" width="6" height="34" rx="3" fill="#f4f6fa"/><rect class="b" style="animation-delay:-0.3s" x="61" y="41.0" width="6" height="46" rx="3" fill="#ff4652"/><rect class="b" style="animation-delay:-0.45s" x="70" y="49.0" width="6" height="30" rx="3" fill="#ff4652"/><rect class="b" style="animation-delay:-0.6s" x="79" y="56.0" width="6" height="16" rx="3" fill="#ff4652"/>
+<rect class="b" style="animation-delay:-0s" x="43" y="55.0" width="6" height="18" rx="3" fill="#f4f6fa"/><rect class="b" style="animation-delay:-0.15s" x="52" y="47.0" width="6" height="34" rx="3" fill="#f4f6fa"/><rect class="b" style="animation-delay:-0.3s" x="61" y="41.0" width="6" height="46" rx="3" fill="#ff9d3d"/><rect class="b" style="animation-delay:-0.45s" x="70" y="49.0" width="6" height="30" rx="3" fill="#ff9d3d"/><rect class="b" style="animation-delay:-0.6s" x="79" y="56.0" width="6" height="16" rx="3" fill="#ff9d3d"/>
 </svg>
