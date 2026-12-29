@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## 1.10.0
+- 💾 GIF Stüdyo yarım kalan işini hatırlar; “Yeni” ile sıfırlanır
+- ↩️ Stüdyoda geri al ve yinele (Ctrl+Z / Ctrl+Y)
+- 🖌️ Arka plan silmeyi fırçayla düzelt: sil ya da geri getir
+- ⚪ Çıkartmaya beyaz çerçeve
+- ⏳ Arka plan silinirken tahmini kalan süre
+
 ## 1.9.0
 - ✂️ WhatsApp çıkartmasında arka plan silme (cihazında çalışır, görsel dışarı gönderilmez)
 - 📝 GIF Stüdyo: birden fazla yazı ve emoji çıkartma; istersen belirli saniyelerde görünür
