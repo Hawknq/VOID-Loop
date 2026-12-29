@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## 1.8.0
+- 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
+
 ## 1.7.0
 - 🧩 Birkaç video/fotoğrafı tek GIF’te birleştirme
 - 📦 Dosya boyutu hedefi (ör. Discord için 8 MB altı)
