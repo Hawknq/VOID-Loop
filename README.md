@@ -14,13 +14,13 @@
 
 <p align="center">
   <b>Sesli GIF ve GIF stüdyosu</b> · Chrome / Brave / Opera eklentisi<br>
-  Fotoğrafa ses ekle, videoyu ya da ekranını GIF'e çevir, WhatsApp çıkartması yap,<br>
+  Fotoğrafa ses ekle, videoyu ya da ekranını GIF'e çevir, arka planı silip WhatsApp çıkartması yap,<br>
   sitelerdeki görselleri sağ tıkla kaydet.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.8.1-ff8a1f?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.9.0-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
@@ -34,9 +34,13 @@
   <img src="images/divider.svg" alt="" width="100%">
 </p>
 
-## 🆕 1.8.1 ile gelenler
+## 🆕 1.9.0 ile gelenler
 
-- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+- ✂️ WhatsApp çıkartmasında arka plan silme (cihazında çalışır, görsel dışarı gönderilmez)
+- 📝 GIF Stüdyo: birden fazla yazı ve emoji çıkartma; istersen belirli saniyelerde görünür
+- 🎨 Filtreler: siyah-beyaz, sıcak, soğuk, canlı, retro; parlaklık ve karşıtlık
+- 🎵 Ses kırpmada seçili kısmı ortasından kaydır ve yalnızca onu dinle
+- 🧩 Stüdyo düzeni: zaman şeridi önizlemenin altında, “Görünüm” başlığı “Yazı ve hız” oldu
 
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
@@ -84,6 +88,12 @@ YouTube gibi siteler videoyu parça parça yayınlar, dosya olarak alınamaz. St
 <summary><b>Çıkartmayı WhatsApp'a nasıl eklerim?</b></summary>
 
 VOID Loop 512×512 WebP dosyasını hazırlar. WhatsApp'a eklemek için bir çıkartma uygulaması gerekir.
+</details>
+
+<details>
+<summary><b>Arka plan silme nasıl çalışıyor?</b></summary>
+
+GIF Stüdyo'da <b>WhatsApp çıkartması</b>nı seçip <b>Arka planı sil</b>'i işaretle. Küçük bir model (U²-Net) cihazında çalışır, görsel hiçbir yere gönderilmez. Videoda her saniye için birkaç saniye bekletebilir; saç teli gibi ince kenarlar ve karışık arka planlar kusurlu çıkabilir.
 </details>
 
 <details>

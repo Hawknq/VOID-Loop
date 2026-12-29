@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## 1.9.0
+- ✂️ WhatsApp çıkartmasında arka plan silme (cihazında çalışır, görsel dışarı gönderilmez)
+- 📝 GIF Stüdyo: birden fazla yazı ve emoji çıkartma; istersen belirli saniyelerde görünür
+- 🎨 Filtreler: siyah-beyaz, sıcak, soğuk, canlı, retro; parlaklık ve karşıtlık
+- 🎵 Ses kırpmada seçili kısmı ortasından kaydır ve yalnızca onu dinle
+- 🧩 Stüdyo düzeni: zaman şeridi önizlemenin altında, “Görünüm” başlığı “Yazı ve hız” oldu
+
 ## 1.8.1
 - 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
 
