@@ -1,5 +1,15 @@
 # Sürüm notları
 
+## 1.7.0
+- 🧩 Birkaç video/fotoğrafı tek GIF’te birleştirme
+- 📦 Dosya boyutu hedefi (ör. Discord için 8 MB altı)
+- 🎞️ Küçük resimli zaman çizgisi ve tek tek kare silme
+- 🔁 Ters oynatma ve bumerang
+- ⏺️ Ekran kaydında bölge seçimi ve geri sayım
+- 🕘 Son oluşturulanlar listesi
+- ✍️ Sürüklenebilir yazı, renk, yazı tipi ve boyut
+- ♾️ Yeni hareketli logo, yeni sürüm bildirimi
+
 ## 1.6.1
 - Loop kendi rengine kavuştu: turuncu. Logo, simgeler ve arayüz güncellendi.
 

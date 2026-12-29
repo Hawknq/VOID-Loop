@@ -24,6 +24,9 @@ Sağ tıkla seçtiğin ya da listelediğin görsel ve videolar, bulundukları si
 - **Mikrofon:** yalnızca sen ses kaydı başlatırsan; kayıt cihazında kalır.
 - **Ekran kaydı:** yalnızca sen "Ekranı kaydet"e basıp tarayıcının penceresinden bir sekme ya da ekran seçersen başlar; kayıt cihazında kalır, hiçbir yere gönderilmez.
 
+## Sürümle gelen ağ istekleri
+- **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
+
 ## İletişim
 **Tunahan Asma (Hawking)** · [tuna.asma@outlook.com](mailto:tuna.asma@outlook.com) · [hawkingunion.space](https://hawkingunion.space)
 
