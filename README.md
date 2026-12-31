@@ -68,6 +68,8 @@ X'te görselin, GIF'in ya da videonun üstüne gel; sol üstte **⬇ VOID** dü�
 - **VOID Loop'ta aç** ya da **GIF / çıkartma yap**
 - Medyanın üstündeyken **D** tuşuyla indir (ayarlardan değiştirilir)
 
+<p align="center"><img src="images/ayarlar.png" alt="Ayarlar sayfası" width="720"></p>
+
 Instagram, TikTok ve Reddit kapalı gelir; **Ayarlar** sayfasından açarsın. Bu üçü yenidir, sorun olursa bildir.
 
 Dosyalar `İndirilenler/VOID-Loop` klasörüne iner. Canlı yayınlar ve Spaces indirilemez.
