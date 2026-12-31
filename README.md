@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="VOID-Loop.zip"><img src="images/hero.png" alt="VOID Loop'u indir" width="100%"></a>
+  <a href="VOID-Loop.zip"><img src="images/hero.svg" alt="VOID Loop'u indir" width="100%"></a>
 </p>
 
 <p align="center">
@@ -42,15 +42,15 @@
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
 
-| GIF stüdyosu | Alan kırpma |
-| :---: | :---: |
-| <img src="images/gif.png" alt="GIF stüdyosu" width="420"> | <img src="images/kirp.png" alt="Alan kırpma" width="420"> |
+<p align="center"><img src="images/p-studyo.png" alt="GIF Stüdyo: videodan GIF, yazı, emoji, hız ve filtre" width="100%"></p>
 
-| Sesli GIF | WhatsApp çıkartması |
-| :---: | :---: |
-| <img src="images/uygulama.png" alt="Sesli GIF uygulaması" width="420"> | <img src="images/cikartma.png" alt="Çıkartma" width="420"> |
+<p align="center"><img src="images/p-kirp.png" alt="Alan kırpma ve kare silme" width="100%"></p>
 
-<p align="center"><img src="images/galeri.png" alt="Sayfadaki tüm görseller" width="100%"></p>
+<p align="center"><img src="images/p-sesli.png" alt="Sesli GIF: fotoğrafa ses ekle" width="100%"></p>
+
+<p align="center"><img src="images/p-cikartma.png" alt="WhatsApp çıkartması ve arka plan silme" width="100%"></p>
+
+<p align="center"><img src="images/p-galeri.png" alt="Sayfadaki tüm görselleri toplu indirme" width="100%"></p>
 
 > Ekran görüntülerindeki görseller örnektir.
 
@@ -67,7 +67,7 @@ X'te görselin, GIF'in ya da videonun üstüne gel; sol üstte **⬇ VOID** dü�
 - **VOID Loop'ta aç** ya da **GIF / çıkartma yap**
 - Medyanın üstündeyken **D** tuşuyla indir (ayarlardan değiştirilir)
 
-<p align="center"><img src="images/ayarlar.png" alt="Ayarlar sayfası" width="720"></p>
+<p align="center"><img src="images/p-ayarlar.png" alt="Ayarlar: siteler, kısayol tuşu, Discord boyut sınırı" width="100%"></p>
 
 Instagram, TikTok ve Reddit kapalı gelir; **Ayarlar** sayfasından açarsın. Bu üçü yenidir, sorun olursa bildir.
 
