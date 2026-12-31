@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.14.0-ff8a1f?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.15.0-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
@@ -34,12 +34,11 @@
   <img src="images/divider.svg" alt="" width="100%">
 </p>
 
-## 🆕 1.14.0 ile gelenler
+## 🆕 1.15.0 ile gelenler
 
+- 🎞️ GIF'ler daha akıcı: varsayılan 15 FPS, kare zamanlaması düzeltildi
+- ⚡ Ekran kaydı bilgisayarı daha az yorar
 - 💜 Discord üyeliğine göre boyut sınırı: Ücretsiz 20 MB, Nitro Basic 50 MB, Nitro 1 GB
-- ⚙ Ayarlar sayfası, kısayol tuşu ve indirme geçmişi
-- 📦 Gönderideki hepsini indir · 📋 görseli kopyala · 🎞️ GIF için aralık seçimi
-- 🌐 Instagram, TikTok ve Reddit düğmesi (ayarlardan açılır, yeni)
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
 

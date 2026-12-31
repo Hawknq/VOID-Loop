@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## 1.15.0
+- 🎞️ GIF'ler daha akıcı: varsayılan 15 FPS, kare zamanlaması düzeltildi
+- ⚡ Ekran kaydı bilgisayarı daha az yorar
+- ℹ️ GIF dosyaları biraz daha büyük, hazırlanması biraz daha uzun sürer
+
 ## 1.14.0
 - 💜 Discord üyeliğini seç: Ücretsiz 20 MB, Nitro Basic 50 MB, Nitro 1 GB
 - 📏 GIF ve video boyut sınırı buna göre gelir (site düğmesi, GIF Stüdyo, Sesli GIF)
