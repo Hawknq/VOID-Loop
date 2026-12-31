@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.11.0-ff8a1f?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.14.0-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
@@ -34,12 +34,12 @@
   <img src="images/divider.svg" alt="" width="100%">
 </p>
 
-## 🆕 1.11.0 ile gelenler
+## 🆕 1.14.0 ile gelenler
 
-- ⬇ X (Twitter): görsel, GIF ve videonun üstüne gelince indirme düğmesi çıkar
-- 🎞️ X videosunu MP4 ya da GIF olarak indir, Loop’ta ya da GIF Stüdyo’da aç
-- 🖼️ Görseller orijinal boyuyla iner
-
+- 💜 Discord üyeliğine göre boyut sınırı: Ücretsiz 20 MB, Nitro Basic 50 MB, Nitro 1 GB
+- ⚙ Ayarlar sayfası, kısayol tuşu ve indirme geçmişi
+- 📦 Gönderideki hepsini indir · 📋 görseli kopyala · 🎞️ GIF için aralık seçimi
+- 🌐 Instagram, TikTok ve Reddit düğmesi (ayarlardan açılır, yeni)
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
 
@@ -66,8 +66,11 @@ X'te görselin, GIF'in ya da videonun üstüne gel; sol üstte **⬇ VOID** dü�
 - **Görsel:** orijinal boyuyla indir
 - **Video / GIF:** MP4 (en yüksek kalite) ya da GIF olarak indir (GIF: ilk 30 saniye)
 - **VOID Loop'ta aç** ya da **GIF / çıkartma yap**
+- Medyanın üstündeyken **D** tuşuyla indir (ayarlardan değiştirilir)
 
-Dosyalar `İndirilenler/VOID-Loop` klasörüne iner. Canlı yayınlar ve Spaces indirilemez. Kurulumdan önce açık olan X sekmesini yenile.
+Instagram, TikTok ve Reddit kapalı gelir; **Ayarlar** sayfasından açarsın. Bu üçü yenidir, sorun olursa bildir.
+
+Dosyalar `İndirilenler/VOID-Loop` klasörüne iner. Canlı yayınlar ve Spaces indirilemez.
 
 <img src="images/t-kurulum.png" alt="Kurulum" width="100%">
 

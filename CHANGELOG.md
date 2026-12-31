@@ -1,5 +1,27 @@
 # Sürüm notları
 
+## 1.14.0
+- 💜 Discord üyeliğini seç: Ücretsiz 20 MB, Nitro Basic 50 MB, Nitro 1 GB
+- 📏 GIF ve video boyut sınırı buna göre gelir (site düğmesi, GIF Stüdyo, Sesli GIF)
+
+## 1.13.0
+- 📦 GIF penceresinde dosya boyutu sınırı
+- 📋 Görseli indirmeden panoya kopyala
+- 🔁 Daha önce indirdiğini haber verir; istersen yine indirirsin
+
+## 1.12.0
+- ⚙ Ayarlar sayfası: düğmeyi aç/kapat, video kalitesi, kısayol tuşu
+- 📦 Gönderideki hepsini tek tıkla indir
+- 🎞️ GIF için başlangıç ve bitiş saniyesi
+- ⌨️ Medyanın üstündeyken D ile indir
+- 🗂️ İndirme geçmişi (yalnızca cihazında)
+- 🌐 Instagram, TikTok ve Reddit desteği (ayarlardan açılır)
+
+## 1.11.1
+- 🔄 Kurulum ve güncellemede açık X sekmelerine düğme kendiliğinden eklenir
+- ⬇ GIF hazırlanırken başka medyalar da indirilebilir
+- 🧹 Güncellemeden sonra sayfada çalışmayan eski düğme kalmaz
+
 ## 1.11.0
 - ⬇ X (Twitter): görsel, GIF ve videonun üstüne gelince indirme düğmesi çıkar
 - 🎞️ X videosunu MP4 ya da GIF olarak indir, Loop’ta ya da GIF Stüdyo’da aç
