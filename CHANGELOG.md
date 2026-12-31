@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## 1.11.0
+- ⬇ X (Twitter): görsel, GIF ve videonun üstüne gelince indirme düğmesi çıkar
+- 🎞️ X videosunu MP4 ya da GIF olarak indir, Loop’ta ya da GIF Stüdyo’da aç
+- 🖼️ Görseller orijinal boyuyla iner
+
 ## 1.10.0
 - 💾 GIF Stüdyo yarım kalan işini hatırlar; “Yeni” ile sıfırlanır
 - ↩️ Stüdyoda geri al ve yinele (Ctrl+Z / Ctrl+Y)

@@ -15,12 +15,12 @@
 <p align="center">
   <b>Sesli GIF ve GIF stüdyosu</b> · Chrome / Brave / Opera eklentisi<br>
   Fotoğrafa ses ekle, videoyu ya da ekranını GIF'e çevir, arka planı silip WhatsApp çıkartması yap,<br>
-  sitelerdeki görselleri sağ tıkla kaydet.
+  sitelerdeki görselleri sağ tıkla, X'teki görsel, GIF ve videoları tek düğmeyle kaydet.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.10.0-ff8a1f?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.11.0-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
@@ -34,13 +34,11 @@
   <img src="images/divider.svg" alt="" width="100%">
 </p>
 
-## 🆕 1.10.0 ile gelenler
+## 🆕 1.11.0 ile gelenler
 
-- 💾 GIF Stüdyo yarım kalan işini hatırlar; “Yeni” ile sıfırlanır
-- ↩️ Stüdyoda geri al ve yinele (Ctrl+Z / Ctrl+Y)
-- 🖌️ Arka plan silmeyi fırçayla düzelt: sil ya da geri getir
-- ⚪ Çıkartmaya beyaz çerçeve
-- ⏳ Arka plan silinirken tahmini kalan süre
+- ⬇ X (Twitter): görsel, GIF ve videonun üstüne gelince indirme düğmesi çıkar
+- 🎞️ X videosunu MP4 ya da GIF olarak indir, Loop’ta ya da GIF Stüdyo’da aç
+- 🖼️ Görseller orijinal boyuyla iner
 
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
@@ -60,6 +58,16 @@
 <img src="images/t-ozellik.png" alt="Özellikler" width="100%">
 
 <p align="center"><img src="images/cards.png" alt="Özellikler" width="100%"></p>
+
+## ⬇ X (Twitter) indirme
+
+X'te görselin, GIF'in ya da videonun üstüne gel; sol üstte **⬇ VOID** düğmesi çıkar.
+
+- **Görsel:** orijinal boyuyla indir
+- **Video / GIF:** MP4 (en yüksek kalite) ya da GIF olarak indir (GIF: ilk 30 saniye)
+- **VOID Loop'ta aç** ya da **GIF / çıkartma yap**
+
+Dosyalar `İndirilenler/VOID-Loop` klasörüne iner. Canlı yayınlar ve Spaces indirilemez. Kurulumdan önce açık olan X sekmesini yenile.
 
 <img src="images/t-kurulum.png" alt="Kurulum" width="100%">
 
@@ -104,6 +112,8 @@ Yok, GIF sessizdir. Ses istersen GIF'i oluşturduktan sonra <b>♪ Ses ekle</b> 
 
 <details>
 <summary><b>Site izni neden soruluyor?</b></summary>
+
+X indirme düğmesi için x.com ve twimg.com erişimi kurulumda istenir.
 
 Bazı sitelerdeki görselleri indirebilmek için tarayıcı o siteye erişim izni ister. Yalnızca gerektiğinde ve o site için sorulur.
 </details>

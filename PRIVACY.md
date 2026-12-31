@@ -1,6 +1,6 @@
 # VOID Loop — Gizlilik Politikası
 
-**Son güncelleme: 29 Aralık 2026**
+**Son güncelleme: 31 Aralık 2026**
 
 VOID Loop, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -16,11 +16,14 @@ Eklentiyi kaldırdığında bu veriler tarayıcı tarafından silinir.
 ## Ağ istekleri
 Sağ tıkla seçtiğin ya da listelediğin görsel ve videolar, bulundukları siteden indirilir. Bu istek, sayfanın kendisinde olduğu gibi o sitenin çerezlerini içerebilir. X, Pinterest, Google/Blogger, Wikipedia, Reddit ve YouTube görsellerinde daha büyük hali aynı hizmetten sorulur.
 
+## X (Twitter) indirme düğmesi
+x.com ve twitter.com'da eklenti, sayfanın zaten indirdiği gönderi verisinden görsel, GIF ve video adreslerini okur. Ek istek atmaz, veriyi saklamaz ve hiçbir yere göndermez. Dosyalar yalnızca sen düğmeye ya da menüye bastığında X'in medya sunucularından (twimg.com) indirilir.
+
 ## İzinler
 - **Sağ tık menüsü, indirmeler, görünmez dönüştürme sayfası:** kaydetme ve dönüştürme.
 - **Depolama:** yukarıdaki veriler.
 - **Tıklanan sekme ve betik ekleme:** "Sayfadaki tüm görseller" dediğinde o sayfadaki görselleri listelemek.
-- **Site erişimi:** kurulumda istenmez; gerektiğinde ilgili site için sorulur.
+- **Site erişimi:** kurulumda yalnızca x.com, twitter.com, pbs.twimg.com ve video.twimg.com istenir (X indirme düğmesi için); diğer siteler gerektiğinde sorulur.
 - **Mikrofon:** yalnızca sen ses kaydı başlatırsan; kayıt cihazında kalır.
 - **Ekran kaydı:** yalnızca sen "Ekranı kaydet"e basıp tarayıcının penceresinden bir sekme ya da ekran seçersen başlar; kayıt cihazında kalır, hiçbir yere gönderilmez.
 
