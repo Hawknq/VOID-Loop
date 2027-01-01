@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## 1.16.0
+- 🌐 ⬇ VOID düğmesi artık bütün sitelerde: resim ve videoların üstünde
+- 🖼️ Resim indirirken genişlik, biçim (PNG, JPG, WEBP, GIF) ve kalite seçimi
+- 🎞️ GIF için genişlik (240–800 px) ve FPS seçimi
+- 📸 Videodan kare kaydetme
+- 🔐 Tarayıcı artık "tüm sitelerdeki verilere erişim" izni ister
+
 ## 1.15.0
 - 🎞️ GIF'ler daha akıcı: varsayılan 15 FPS, kare zamanlaması düzeltildi
 - ⚡ Ekran kaydı bilgisayarı daha az yorar
