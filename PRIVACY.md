@@ -1,6 +1,6 @@
 # VOID Loop — Gizlilik Politikası
 
-**Son güncelleme: 1 Ocak 2027**
+**Son güncelleme: 2 Ocak 2027**
 
 VOID Loop, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -38,6 +38,9 @@ Ayarların (seçtiğin Discord üyeliği dahil) ve son 200 indirmenin adı, zama
 
 ## Sürümle gelen ağ istekleri
 - **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
+
+## Ayar yedeği
+"Ayarları yedekle" dediğinde ayarların cihazına bir dosya olarak iner; hiçbir yere gönderilmez. Dosya yalnızca sen "Yedekten yükle" ile seçtiğinde okunur.
 
 ## İletişim
 **Tunahan Asma (Hawking)** · [tuna.asma@outlook.com](mailto:tuna.asma@outlook.com) · [hawkingunion.space](https://hawkingunion.space)

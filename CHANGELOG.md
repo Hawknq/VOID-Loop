@@ -1,5 +1,15 @@
 # Sürüm notları
 
+## 1.17.0
+- 💾 Ayar yedeği: Hakkında penceresinden yedekle, geri yükle
+
+## 1.16.2
+- 🐞 Adresinde virgül olan görseller artık doğru iniyor
+
+## 1.16.1
+- 🚫 YouTube videolarının üstünde ⬇ VOID düğmesi artık çıkmıyor
+- 🐞 Üst üste iki düğme çıkma hatası giderildi
+
 ## 1.16.0
 - 🌐 ⬇ VOID düğmesi artık bütün sitelerde: resim ve videoların üstünde
 - 🖼️ Resim indirirken genişlik, biçim (PNG, JPG, WEBP, GIF) ve kalite seçimi

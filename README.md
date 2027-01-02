@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.16.0-ff8a1f?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.17.0-ff8a1f?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ff8a1f?style=for-the-badge">
@@ -34,12 +34,11 @@
   <img src="images/divider.svg" alt="" width="100%">
 </p>
 
-## 🆕 1.16.0 ile gelenler
+## 🆕 1.17.0 ile gelenler
 
-- 🌐 **⬇ VOID düğmesi her sitede:** resim ve videoların üstünde
-- 🖼️ **Resimde seçenek:** genişlik, biçim (PNG, JPG, WEBP, GIF) ve kalite
-- 🎞️ **GIF'te seçenek:** genişlik (240–800 px) ve FPS
-- 📸 **Videodan kare kaydetme**
+- 💾 **Ayar yedeği:** Hakkında penceresinden yedekle, geri yükle
+- 🐞 Adresinde virgül olan görseller artık doğru iniyor
+- 🚫 YouTube videolarının üstünde ⬇ VOID düğmesi artık çıkmıyor
 
 <img src="images/t-ekran.png" alt="Ekran görüntüleri" width="100%">
 
